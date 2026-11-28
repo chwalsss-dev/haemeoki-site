@@ -52,9 +52,11 @@ a { color: var(--main); }
 .toc { background: var(--panel); border-radius: 12px; padding: 14px 16px 14px 38px; }
 .toc li { margin-bottom: 2px; }
 .table-wrap { overflow-x: auto; margin: 0 0 16px; -webkit-overflow-scrolling: touch; }
-table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 15px; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
 th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
-th { background: var(--panel); font-weight: 700; white-space: nowrap; }
+th { background: var(--panel); font-weight: 700; }
+/* 줄 머리가 왼쪽에 있는 표(국외 이전) — 머리 칸은 좁게 */
+td:first-child, tr > th:first-child:not(:only-child) { width: 26%; }
 .links { list-style: none; padding: 0; }
 .links li { margin: 0 0 10px; }
 .links a {
