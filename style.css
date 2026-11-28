@@ -1,0 +1,72 @@
+/* 해먹이 안내 페이지 — 외부 글꼴·스크립트 없음. 색은 앱 theme.ts에서 가져왔다 */
+:root {
+  --bg: #ffffff;
+  --panel: #f4f4f2;
+  --line: #e4e3e0;
+  --ink: #211e1c;
+  --sub: #75726e;
+  --main: #1f5e4d;
+  --mint: #e8f3ef;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161514;
+    --panel: #201f1d;
+    --line: #34322f;
+    --ink: #f1efec;
+    --sub: #a9a59f;
+    --main: #7fc4ad;
+    --mint: #1d2b26;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+main { max-width: 720px; margin: 0 auto; padding: 28px 16px 64px; }
+header.top { margin-bottom: 24px; }
+.brand { font-size: 14px; font-weight: 700; color: var(--main); text-decoration: none; }
+h1 { font-size: 26px; line-height: 1.35; margin: 8px 0 6px; }
+h2 { font-size: 20px; line-height: 1.4; margin: 40px 0 10px; padding-top: 8px; border-top: 1px solid var(--line); }
+h3 { font-size: 17px; margin: 24px 0 6px; }
+p, ul, ol { margin: 0 0 12px; }
+ul, ol { padding-left: 22px; }
+li { margin-bottom: 4px; }
+a { color: var(--main); }
+.meta { color: var(--sub); font-size: 14px; margin: 0; }
+.note {
+  background: var(--mint);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin: 16px 0;
+}
+.note p:last-child, .note ul:last-child { margin-bottom: 0; }
+.toc { background: var(--panel); border-radius: 12px; padding: 14px 16px 14px 38px; }
+.toc li { margin-bottom: 2px; }
+.table-wrap { overflow-x: auto; margin: 0 0 16px; -webkit-overflow-scrolling: touch; }
+table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 15px; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--panel); font-weight: 700; white-space: nowrap; }
+.links { list-style: none; padding: 0; }
+.links li { margin: 0 0 10px; }
+.links a {
+  display: block;
+  min-height: 56px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: var(--panel);
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 700;
+}
+.links a span { display: block; font-weight: 400; font-size: 14px; color: var(--sub); }
+.mail { font-weight: 700; font-size: 18px; }
+footer { margin-top: 48px; color: var(--sub); font-size: 14px; }
